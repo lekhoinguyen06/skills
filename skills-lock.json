@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "tour": {
+      "source": "lekhoinguyen06/skills",
+      "commit": "d7fface820b0f7a7604e56d2a3902abd1792e813",
+      "sourceType": "github",
+      "skillPath": "skills/tour/SKILL.md",
+      "computedHash": "7a89333f68b78b4f56b714afa19bccf1f6ac109931837f31b8418840a59fcb58"
+    }
+  }
+}
