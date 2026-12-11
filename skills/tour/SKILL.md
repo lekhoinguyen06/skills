@@ -7,11 +7,25 @@ description: Take a tour through the repository.
 
 ## About
 
-This skill is a part of the `le` skill set, where the only rule is "No write mode". Why?
+This skill is a part of the "le skill set", where the only rule is "No write mode".
 
-- Ownership. If you want to create an general software, just harness it; else, you need deep ownership.
-- Focus. Agents do too much. Don't burn the process.
-- Happiness.
+## Setup
+
+DO(Agent must insist there exist a `le` skill somewhere you can reach, as it is the index skill of the "le skill set")
+
+If (you can't find it) {
+
+DO(Ask the user to choose either: (The developer to install the `le` skill, or show you how to reach it) OR (You help them install it))
+
+DO(You can add it by running the following command.
+
+```bash
+npx skills add https://github.com/lekhoinguyen06/skills --skill le
+```
+
+)
+
+}
 
 ## Skill
 
