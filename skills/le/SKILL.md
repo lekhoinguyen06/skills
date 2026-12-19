@@ -1,5 +1,5 @@
 ---
-title: Le Skill
+name: le
 description: The skill to setup Le agents.
 ---
 

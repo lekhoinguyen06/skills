@@ -1,19 +1,4 @@
 {
-  "skills": {
-    "le": {
-      "commit": "b1550240782721c996926ab8cc7ee3d00c5b8e5d",
-      "computedHash": "c0586ae94b63edbc49d83aa56aa682fc2f134407e131405cb79a15c4059ea723",
-      "skillPath": "skills/le/SKILL.md",
-      "source": "lekhoinguyen06/skills",
-      "sourceType": "github"
-    },
-    "tour": {
-      "commit": "b1550240782721c996926ab8cc7ee3d00c5b8e5d",
-      "computedHash": "5551c5cb5af8f42c7da5eb46a478f9bebf74523c00f165674f161be834cebeb3",
-      "skillPath": "skills/tour/SKILL.md",
-      "source": "lekhoinguyen06/skills",
-      "sourceType": "github"
-    }
-  },
+  "skills": {},
   "version": 2
 }
