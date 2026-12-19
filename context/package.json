@@ -1,18 +1,48 @@
 {
-  "name": "context",
-  "module": "index.ts",
+  "name": "@lekhoinguyen06/skills",
+  "version": "0.1.0",
+  "description": "\"bánh mì\" is a Vietnamese word that means bread.",
+  "author": "lekhoinguyen06",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lekhoinguyen06/skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lekhoinguyen06/skills/issues"
+  },
+  "keywords": [
+    "skill",
+    "le"
+  ],
+  "license": "MIT",
   "type": "module",
-  "private": true,
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README",
+    "LICENSE"
+  ],
   "scripts": {
-    "typecheck": "bun check"
+    "build": "bunup",
+    "dev": "bunup --watch",
+    "deploy": "bunup && npm publish --access public",
+    "gen-skill": "bun run scripts/gen-skill.ts"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "bunup": "^0.16.32"
   },
   "peerDependencies": {
     "typescript": "^7"
   },
   "dependencies": {
-    "banhmi": "^0.2.3"
+    "banhmi": "^0.2.4"
   }
 }
