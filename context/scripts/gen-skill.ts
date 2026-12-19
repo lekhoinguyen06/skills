@@ -8,6 +8,13 @@ eat({
     MDPlugin({
       outDir: "../skills/le",
       fileName: "SKILL",
+      frontMatter: {
+        key: false,
+        custom: {
+          title: "Le Skill",
+          description: "The skill to setup Le agents.",
+        },
+      },
     }),
   ],
 });

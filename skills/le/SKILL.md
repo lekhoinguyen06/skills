@@ -1,3 +1,8 @@
+---
+title: Le Skill
+description: The skill to setup Le agents.
+---
+
 The skill to setup Le agents.
 
  ### Init
