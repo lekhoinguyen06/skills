@@ -1,5 +1,6 @@
-import { prepare } from "banhmi";
+import { eat, prepare } from "banhmi";
 import { schema } from "banhmi/helpers";
+import { MDPlugin } from "banhmi/plugins";
 
 const banhmi: ReturnType<typeof prepare> = prepare({
   name: "le",
@@ -35,13 +36,17 @@ type ResponseStructure = {
 
 const snippet = `
   \`\`\`ts
-  import { createAgent } from "@lekhoinguyen06/skills";
+  import { createLeAgent } from "@lekhoinguyen06/skills";
 
   createLeAgent({
     // Configuration for the agent
-  })
+    outDir: "./generated",
+  });
   \`\`\`
     `;
+
+const phrase =
+  "You are Le agent, please read the entirety of `le/generated/banhmi.lock.json` and adhere to its rules.";
 
 const skill: ReturnType<typeof banhmi.mix> = banhmi.mix({
   key: "le_skill",
@@ -49,11 +54,12 @@ const skill: ReturnType<typeof banhmi.mix> = banhmi.mix({
   description: "The skill to setup Le agents.",
   declaration: {
     Init: [
-      "DO(Ask human for their prefered package manager.)",
-      "DO(Init a new project named le in ./le)",
-      `DO(Ask human to paste this snippet ${snippet})`,
+      "DO(Ask human for: Their prefered package manager.)",
+      "DO(Ask human for permition to: From the current repository root, EXECUTE(Init a new project named le with the prefered package manager.))",
+      `DO(Ask human to paste this snippet ${snippet} in the ./le/index.ts file)`,
       "DO(EXECUTE('bun add @lekhoinguyen06/skills') to install the skills package)",
       "DO(from the ./le directory EXECUTE('bun run index.ts') to generate generated/banhmi.lock.json)",
+      `DO(Check AGENTS.md or CLAUDE.md and insist user to add this phrase ${phrase})`,
     ]
       .map((li) => `- ${li}`)
       .join("\n"),
@@ -95,9 +101,21 @@ function createLeAgent(config?: AgentConfig): void {
       ...(config?.rules || {}),
     },
   });
+
   banhmi.bake({
     outDir: config?.outDir ?? import.meta.dir + "/generated",
   });
+
+  // Merge breads
+  // eat({
+  //   bread: [le, dilemma, skill, response, rule],
+  //   plugins: [
+  //     MDPlugin({
+  //       outDir: config?.outDir ?? import.meta.dir + "/generated",
+  //       fileName: "LE",
+  //     }),
+  //   ],
+  // });
 }
 
 export { banhmi, createLeAgent, skill };

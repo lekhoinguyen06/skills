@@ -1,23 +1,21 @@
-# context
+# le
 
-To install dependencies:
+No write mode.
+
+## About
+
+This repository contains skill sets for agents, refered internally as the `le` skill set.
+
+## Why
+
+- Ownership. If you want to create an general software, just harness it; else, you need deep ownership.
+- Focus. Agents do too much. Don't burn the process.
+- Happiness.
+
+I believe when AI do most the grunt work, the least thing we can do is type it back in. I believe typing serve as the last sanity check barrier. It is so boring that you: actually ended up learning something; wonder how to keep it simpler.
+
+## Setup
 
 ```bash
-bun install
+npx skills add https://github.com/lekhoinguyen06/skills --skill le
 ```
-
-To run:
-
-```bash
-bun run index.ts
-```
-
-To type check:
-
-```bash
-bun check
-```
-
-Run `bun fmt` to format the code.
-
-This project was created using `bun init` in bun v1.4.5. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
