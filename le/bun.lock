@@ -5,7 +5,7 @@
     "": {
       "name": "le",
       "dependencies": {
-        "@lekhoinguyen06/skills": "0.1.1",
+        "@lekhoinguyen06/skills": "0.1.2",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -16,7 +16,7 @@
     },
   },
   "packages": {
-    "@lekhoinguyen06/skills": ["@lekhoinguyen06/skills@0.1.1", "", { "dependencies": { "banhmi": "^0.2.4" }, "peerDependencies": { "typescript": "^7" } }, "sha512-YCe832TcRW6DD6EFUKJngFL3mBA31BKquHfAXZxbGTfNyCpC7pcOrJoMJUZSBIDDxSr8c1fxDfygMRLYpYw1og=="],
+    "@lekhoinguyen06/skills": ["@lekhoinguyen06/skills@0.1.2", "", { "dependencies": { "banhmi": "^0.2.4" }, "peerDependencies": { "typescript": "^7" } }, "sha512-bRiy4iUh/Jeq/mho6m0Y2Y1VfFBIqL5IqkMNe9NkMwnQbY7FeSG23PHGw9kZd5h6ITNpHUiaUHLodRsr8024lw=="],
 
     "@types/bun": ["@types/bun@1.5.0", "", { "dependencies": { "bun-types": "1.5.0" } }, "sha512-0M9ZFP/obsQnRCvch2JAtu4i4NOCs3Joij6C/vIeAnAql2Af90NZbgrFIOY/5KCZPQ0ModYyEfF6iCD95zsawQ=="],
 

@@ -22,7 +22,7 @@
       "ubiquitous": "Le Skill",
       "description": "The skill to setup Le agents.",
       "declaration": {
-        "Init": "- DO(Ask human for their prefered package manager.)\n- DO(Init a new project named le in ./le)\n- DO(Ask human to paste this snippet \n  ```ts\n  import { createAgent } from \"@lekhoinguyen06/skills\";\n\n  createLeAgent({\n    // Configuration for the agent\n  })\n  ```\n    )\n- DO(EXECUTE('bun add @lekhoinguyen06/skills') to install the skills package)\n- DO(from the ./le directory EXECUTE('bun run index.ts') to generate generated/banhmi.lock.json)",
+        "Init": "- DO(Ask human for: Their prefered package manager.)\n- DO(Ask human for permition to: From the current repository root, EXECUTE(Init a new project named le with the prefered package manager.))\n- DO(Ask human to paste this snippet \n  ```ts\n  import { createLeAgent } from \"@lekhoinguyen06/skills\";\n\n  createLeAgent({\n    // Configuration for the agent\n    outDir: \"./generated\",\n  });\n  ```\n     in the ./le/index.ts file)\n- DO(EXECUTE('bun add @lekhoinguyen06/skills') to install the skills package)\n- DO(from the ./le directory EXECUTE('bun run index.ts') to generate generated/banhmi.lock.json)\n- DO(Check AGENTS.md or CLAUDE.md and insist user to add this phrase You are Le agent, please read the entirety of `le/generated/banhmi.lock.json` and adhere to its rules.)",
         "Read": "The banhmi.lock.json file aggregate all of the information needed for Le agent."
       }
     },
