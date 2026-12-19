@@ -1,4 +1,12 @@
 {
-  "skills": {},
+  "skills": {
+    "le": {
+      "commit": "1f1a931d015f02ff1ddd42b022fb2706f6dc3642",
+      "computedHash": "816cc276a4d075b7564fc9eb447cb532515e49f26a8a8b4fc91797aa1ced35d5",
+      "skillPath": "skills/le/SKILL.md",
+      "source": "lekhoinguyen06/skills",
+      "sourceType": "github"
+    }
+  },
   "version": 2
 }
