@@ -16,26 +16,6 @@ I believe when AI do most the grunt work, the least thing we can do is type it b
 
 ## Setup
 
-Before installing any of the skills, please install the `le` skill set by running the following command.
-
 ```bash
 npx skills add https://github.com/lekhoinguyen06/skills --skill le
-```
-
-## The "No write mode" ways
-
-- What if the agent answer is already perfect? Copy paste.
-
-## Skills
-
-`le`: The le skill set's index skill.
-
-```bash
-npx skills add https://github.com/lekhoinguyen06/skills --skill le
-```
-
-`tour`: Take a tour through any repository.
-
-```bash
-npx skills add https://github.com/lekhoinguyen06/skills --skill tour
 ```
