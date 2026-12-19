@@ -37,7 +37,7 @@ const snippet = `
   \`\`\`ts
   import { createAgent } from "@lekhoinguyen06/skills";
 
-  createAgent({
+  createLeAgent({
     // Configuration for the agent
   })
   \`\`\`
@@ -96,7 +96,7 @@ function createLeAgent(config?: AgentConfig): void {
     },
   });
   banhmi.bake({
-    outDir: (config?.outDir ?? import.meta.dir) + "/generated",
+    outDir: config?.outDir ?? import.meta.dir + "/generated",
   });
 }
 
