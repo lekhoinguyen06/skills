@@ -10,7 +10,7 @@ description: The skill for Le human and Le agent.
 
 ## Workspace
 
-`LE.md` file or the `le` skill.
+The `le` skill. Human may provide additional instructions to Le agent in a `LE.md` file at the project root.
 
 ## Rules
 

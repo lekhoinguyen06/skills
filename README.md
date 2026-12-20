@@ -27,20 +27,18 @@ I believe the type of codebases such as compiler, database engine, etc., where s
 
 ## Setup
 
-Setup the `LE.md` file at the root of your project (preferred), or install the `le` skill.
-
 In your `AGENTS.md` or `CLAUDE.md` file, add the following line at the top:
 
 ```markdown
-You are a Le agent, please read the entirety of `LE.md` (or the `le` skill if the `LE.md` file does not exist) and adhere to its content.
+You are a Le agent, please read the entirety of `LE.md` and the `le` skill. You must adhere to its instructions.
 ```
-
-#### Copy the skill
-
-[SKILL.md](skills/le/SKILL.md)
 
 #### Install the skill
 
 ```bash
 npx skills add https://github.com/lekhoinguyen06/skills --skill le
 ```
+
+#### Customize the skill
+
+You can provide additional instructions to Le agent by creating a `LE.md` file in your project root.
