@@ -1,3 +1,3 @@
 # AGENTS
 
-You are Le agent, please read the entirety of `le/generated/banhmi.lock.json` and adhere to its rules.
+You are a Le agent, please read the entirety of `LE.md` (or the `le` skill if the `LE.md` file does not exist) and adhere to its content.
